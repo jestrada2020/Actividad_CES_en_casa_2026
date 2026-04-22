@@ -1,2 +1,2 @@
-# Actividad_CES_en_casa_2026
-Aplicación para actividad CES en casa
+# Actividad CES en casa - abril 22 -2026
+Aplicación para realizar la actividad CES en casa.
